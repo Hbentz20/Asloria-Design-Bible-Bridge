@@ -22,7 +22,7 @@ These are contradictions between drafts, or rules that point at something that d
 | Armor vs AC vs Defense all used for the number you hit | Crits, Fight or Flight, Guard | Settle on one term (Defense was proposed) |
 | Grit, Focus and Fortune pools of 0 at +0 modifier | Expressions | Resolved: Grit and Focus became tens-digit pools (2026-10-17); the Fortune pool has a minimum of 0 (Established 2026-10-24) |
 | Fortune overlaps with the Providence-in-saves substitution | Expressions, Saves | Fold the save rule into Fortune, or keep both |
-| HP stays "like D&D" while the Guard plan wants low, slow-growing HP | Combat | Decide the HP scale before Guard math |
+| HP stays "like D&D" while the Guard plan wants low, slow-growing HP | Combat | Resolved 2026-12-07: HP = race HP value × Vigor ÷ 10, rounded down (race values 2 or 3); see the Combat tab's Guard and HP paragraph. |
 | Rally costs 1 Grit, but Grit equals Vigor mod and refreshes only on a week-long Long Rest, so most characters could Rally once or twice a week. Grit is also meant for survival and conditions, not damage reduction | The Exchange, Grit | Resolved 2026-10-12: Rally stays tied to Grit; Vigor at least half its maximum grants 1 free Grit per day |
 | Generic Step (Minor, 5 ft without provoking) duplicates Relentless Advance (1 Momentum) and undercuts Quick Step (1 Tempo) | The Exchange, Momentum, Tempo | Proposed: cut Step; moving without provoking is what Momentum and Tempo buy |
 | Free Harry (+2 Guard damage) outclasses Press the Attack (1 Momentum for +1 damage) | The Exchange, Momentum | Proposed: keep Harry as the floor; Press the Attack adds to both Guard and HP damage and stacks with Harry |
@@ -89,6 +89,6 @@ You left off about to set Guard's numbers; the agreed order from there was Guard
 - [ ] **Ability Catalog (added 2026-10-21):** file every Path ability in the Ability Catalog tab with the Established data fields, starting with the Sword path; placement fields stay Open until the holistic review.
 - [ ] **Holistic Path review:** with the catalog filled, review all three Paths together (roles, overlaps, gaps, convergence candidates), then derive branches and place abilities into tiers.
 - [ ] **Momentum decisions awaiting the creator (2026-10-21):** all resolved 2026-10-21.
-- [ ] **Still Open from 2026-10-21:** define Charge; decide the fate of the Fighting Maneuvers subsystem; set the penalties for 14 Short Rests without a Long Rest; translate 5e holdovers (Witchbane's 'level', Frenzy's resistance, temporary HP) into Guard-era terms.
+- [ ] **Still Open from 2026-10-21:** define Charge; decide the fate of the Fighting Maneuvers subsystem; translate 5e holdovers (Witchbane's 'level', Frenzy's resistance, temporary HP) into Guard-era terms.
 - [ ] **Tempo and the other Expressions:** test whether the Momentum model (small universal core plus Path abilities) fits Tempo and Grit.
 - [ ] **Interactive tree (later):** a clickable player resource generated from the catalog's fields.

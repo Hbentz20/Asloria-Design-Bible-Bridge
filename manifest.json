@@ -1,6 +1,6 @@
 {
   "doc_url": "https://claude.ai/artifact/Dc8Nypw42Rc1r671wapdtd",
-  "synced_at": "2026-12-08T00:07:31Z",
+  "synced_at": "2026-12-08T07:18:20Z",
   "tabs": [
     {
       "order": 1,
@@ -16,10 +16,10 @@
       "order": 2,
       "name": "Core Rules",
       "id": "ea8f2766-3ed7",
-      "rev": 2,
+      "rev": 8,
       "file": "tabs/02-core-rules.md",
-      "bytes": 49805,
-      "sha256": "68d5e1523b2bd467130dce0a50f291f5fe2983e4d577f1db0ed7a7f60d2df8c3",
+      "bytes": 51705,
+      "sha256": "10da23aba04eb03075d604b19c4009a4530de207521bdeacfbcfa732f29ef933",
       "transcribed": false
     },
     {
@@ -56,50 +56,50 @@
       "order": 6,
       "name": "Ability Catalog",
       "id": "0e50a814-267d",
-      "rev": 9,
+      "rev": 10,
       "file": "tabs/06-ability-catalog.md",
-      "bytes": 12329,
-      "sha256": "98addb556f6e61bbcea391b23d26fa2f9665370cc91f83377b04481b69358189",
+      "bytes": 12368,
+      "sha256": "a3378dceae37092c369e24d22926961c3f895ad69d02ba84a172cef6645cb3ee",
       "transcribed": true
     },
     {
       "order": 7,
       "name": "Combat",
       "id": "1fd1d293-8350",
-      "rev": 47,
+      "rev": 52,
       "file": "tabs/07-combat.md",
-      "bytes": 117165,
-      "sha256": "b6e7c2330ca83ec1a4be52a4f5880a4bb96a27214a844a6dbfc7cbfa0ced1770",
+      "bytes": 117587,
+      "sha256": "6848b4657fa7809b6ebac602bb8daca5f674095c0b94f746a85bc8560e384200",
       "transcribed": false
     },
     {
       "order": 8,
       "name": "Clarity and Conditions",
       "id": "f324c95b-93c8",
-      "rev": 2,
+      "rev": 3,
       "file": "tabs/08-clarity-and-conditions.md",
-      "bytes": 7786,
-      "sha256": "d7eeef153e626d0e8277088327efba1c1933780189a1bd0304d80132853a7fc9",
+      "bytes": 8039,
+      "sha256": "c5b8563d355afb976da8f651e20d549732a75fbca42c4001dcc178fd2fcbd1a9",
       "transcribed": true
     },
     {
       "order": 9,
       "name": "Open Issues and Next Steps",
       "id": "1c02debe-2d19",
-      "rev": 2,
+      "rev": 4,
       "file": "tabs/09-open-issues-and-next-steps.md",
-      "bytes": 15125,
-      "sha256": "93813c02f1c36bb8530522893cabae6a9794bb738fac202ed9e897d4d72ab6b5",
+      "bytes": 15165,
+      "sha256": "9d2ee14d2aea88487c0bd7df771bb6c7dc3f27fcfc1f71eeceafb8c243def23c",
       "transcribed": true
     },
     {
       "order": 10,
       "name": "Decision log",
       "id": "30896428-c559",
-      "rev": 18,
+      "rev": 19,
       "file": "tabs/10-decision-log.md",
-      "bytes": 79150,
-      "sha256": "638b8976483e0cc9b244ec9c7df16c04ebdb6261828e4ed97c77b358ad12e5c8",
+      "bytes": 83107,
+      "sha256": "a4b2c8d3b617fcc2d626288a586c64a94c0e0d377e4586e303f0044753e1c03a",
       "transcribed": false
     },
     {

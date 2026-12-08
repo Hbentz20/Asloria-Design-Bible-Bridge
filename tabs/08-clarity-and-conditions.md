@@ -83,6 +83,6 @@ Only the five elemental conditions have rules text; at least a dozen more are na
 
 Also in force: Surprised and Unaware (see Surprise) and the elemental conditions above (Burning, Caustic, Frostbitten, Seized, Poisoned, Soaked).
 
-**Fatigue (Established 2026-10-16; merges Fatigue and Exhaustion):** 1 Weary, physical tests one tier harder; 2 Worn, Speed −10 ft; 3 Spent, −2 to attacks and Defense; 4 Collapsing, you fall unconscious. Recover one level per Short Rest and all levels on a Long Rest.
+**Fatigue (Established 2026-10-16; merges Fatigue and Exhaustion; ladder and recovery revised 2026-12-07):** Fatigue is gained and recovered one level at a time, and each level's effects add to those below it. 1 Weary, physical tests one tier harder; 2 Worn, also Speed −10 ft; 3 Spent, also −2 to attacks; 4 Faltering, also −2 to Defense; 5 Collapsing, you fall unconscious. Recover one level per Short Rest, but never below your Worn to the Bone floor; a rough night recovers none. Recover all levels on a Long Rest.
 
 **Fatigue/Exhaustion (Open):** resolved 2026-10-16: one Fatigue ladder (above) replaces both terms.
