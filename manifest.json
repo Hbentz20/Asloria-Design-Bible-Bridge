@@ -1,6 +1,6 @@
 {
   "doc_url": "https://claude.ai/artifact/Dc8Nypw42Rc1r671wapdtd",
-  "synced_at": "2026-10-27T08:24:13Z",
+  "synced_at": "2026-12-08T00:07:31Z",
   "tabs": [
     {
       "order": 1,
@@ -66,10 +66,10 @@
       "order": 7,
       "name": "Combat",
       "id": "1fd1d293-8350",
-      "rev": 46,
+      "rev": 47,
       "file": "tabs/07-combat.md",
-      "bytes": 116936,
-      "sha256": "a6aae911d2133e63cce5dde17022794e5cae2fb05ea201c5f2dba7edad328ce3",
+      "bytes": 117165,
+      "sha256": "b6e7c2330ca83ec1a4be52a4f5880a4bb96a27214a844a6dbfc7cbfa0ced1770",
       "transcribed": false
     },
     {
@@ -96,10 +96,10 @@
       "order": 10,
       "name": "Decision log",
       "id": "30896428-c559",
-      "rev": 17,
+      "rev": 18,
       "file": "tabs/10-decision-log.md",
-      "bytes": 78513,
-      "sha256": "8e61b6cd0777b28aa8aac0c1fcfe5c66c6bb2590b81a9a5908e91940a55665e6",
+      "bytes": 79150,
+      "sha256": "638b8976483e0cc9b244ec9c7df16c04ebdb6261828e4ed97c77b358ad12e5c8",
       "transcribed": false
     },
     {
