@@ -7,7 +7,8 @@ Each run starts fresh. Follow these steps exactly. Never edit the Design Bible. 
 1. **Check for changes.** List the doc's tabs in display order. For each tab, do a minimal read (a search for text that won't match) to get its current revision. Compare each tab's ID and revision with `manifest.json`. If the manifest is missing, treat every tab as changed. If nothing changed, report "No change" and stop without committing.
 
 2. **Export each changed tab** as Markdown with maxBytes 11534336.
-   - If the result was saved to a tool-results file, decode it with a Python script that reads that file.
+   - If the result was saved as a Markdown file (the result says "saved to" a `.md` path), copy that file byte for byte. Its size must match the bytes the connector reported. Record the export's revision and mark the tab `"transcribed": false`.
+   - If the result was saved as a tool-results file holding base64, decode it with a Python script that reads that file. Its size must match the bytes the connector reported. Record the export's revision and mark the tab `"transcribed": false`.
    - If it came back inline, write the encoded text to a file and decode it, then export the tab again and repeat. The two decoded files must have the same sha256 and match the size the connector reported. If they differ, export a third time and keep the version two exports agree on. If no two agree, stop and report without committing. All agreeing exports must report the same revision; record that revision. Mark the tab `"transcribed": true` in the manifest.
    - Never type or edit the content itself.
 
