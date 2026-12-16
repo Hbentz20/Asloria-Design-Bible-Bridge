@@ -101,6 +101,8 @@ Through advancement, a character gains specializations, each in a subskill of a 
 
 The specialization bonus is added to the character's full skill **before** the difficulty fraction is applied (Established 2026-10-14). A Tracking specialist with a +15% specialization and Survival at 65% reaches 80, so a Hard test uses one third of 80: 26.
 
+**Hidden subskills (Draft 2026-12-15):** a few subskills aren't on the skills table. A character learns one exists only by pursuing it in play, through a mentor, proper texts or hard experience, as the GM allows; from then on it works like any other subskill, and a character with Training in its skill can specialize in it. Medicine has one: **Surgery**. What Surgery covers is Open (candidates: Maiming, Lingering wounds, and the exceptional means that heal a Ruin or a Loss).
+
 ### Gambling
 
 Gambling breaks the usual pattern, because fortune favours the bold of any stripe: **Gambling % = (Providence + the character's highest other attribute) ÷ 5 + Training %.**

@@ -103,11 +103,18 @@ HP recovers mostly on a Long Rest (a week). (Established)
 | 8 | Off arm | Sprained: no Shield Block; two-handed weapons −1 to attack | Broken: you can't hold a shield; two-handed weapons −2 to attack |
 | 9–10 | Legs | Twisted: Speed −10 ft, can't Sprint | Torn: Speed halved, can't Sprint or Dodge |
 
+**Hands and feet (Established 2026-12-09; numbers Draft):** two more locations, assigned by the situation rather than rolled: exposure, traps, falls, and abilities or critical effects that name them. The d10 location roll above doesn't include them (whether hits can roll them is Open until the Injury table is next calibrated). Hand and arm, and feet and legs, are separate locations for *Same location again*. Note which hand is hurt.
+
+| Location | Light | Serious |
+| --- | --- | --- |
+| Hand | Numbed or jammed: tests that need that hand's fine work (Medicine, tools, lockwork, climbing) are one tier harder | Blackened or broken fingers: those tests are one tier harder, and attacks with a weapon held in that hand are −1; an off hand can't hold a shield |
+| Feet | Raw or numb feet: −2 to Footing saves | Frost-blackened or torn feet: −2 to Footing saves, Speed −10 ft, can't Sprint |
+
 **Maiming (96+):** the Serious effect, and the wound turns: unless it is treated before the end of your next Short Rest, it becomes a Grave Wound.
 
 **Same location again:** a new Injury where you already have one makes that Injury one step worse (Light to Serious, Serious to Maiming) instead of adding a second. A new Injury on a Maiming wound is a Grave Wound at once.
 
-**Treatment and healing:** treating an Injury takes a successful Medicine test (Tend) during a Brief or Short Rest, one test per Injury: Normal for Light, Medium for Serious, Hard for Maiming. A failed test can be tried again at the next rest. A treated Light Injury heals at the end of the next Long Rest. A treated Serious Injury becomes Light at the end of a Long Rest, so it takes two. Untreated Injuries don't heal. Endure can suspend one Injury for 1 Grit.
+**Treatment and healing:** treating an Injury takes a successful Medicine (First Aid) test (Tend) during a Brief or Short Rest, one test per Injury: Normal for Light, Medium for Serious, Hard for Maiming. HP Tend and Injury treatment are separate uses of Medicine. HP Tend restores 1d4 HP on a successful test during a Brief Rest, at most once per patient per day. Injury treatment does not restore HP and may be attempted once per Injury during an eligible rest, provided the necessary opportunity for treatment exists (Established 2026-12-15). A failed test can be tried again at the next rest. A treated Light Injury heals at the end of the next Long Rest. A treated Serious Injury becomes Light at the end of a Long Rest, so it takes two. Untreated Injuries don't heal. Endure can suspend one Injury for 1 Grit.
 
 **Tested (Proposed findings):** about 1.0–1.7 Injuries per fighter who falls, and 3–8% of duel winners take one (about 40% of a 2v2 winning side, counting fallen allies). Severity comes out about 53% Light, 30% Serious and 17% Maiming. One Light Injury drops a fighter to 44–48% against the same build uninjured; one Serious drops them to 37–45%; two Serious Injuries (torso and weapon arm) to 27–32%. Leg Injuries change nothing in the engine because movement isn't modeled. Off-arm Injuries hurt only shield and two-handed fighters. A first draft with Guard maximum −2 / −4 on the torso was too harsh (25–30% for Serious), so the torso was halved.
 
@@ -124,22 +131,25 @@ HP recovers mostly on a Long Rest (a week). (Established)
 | d100 + modifier | Result | Effect |
 | --- | --- | --- |
 | 01–40 | Scar | A permanent mark with no rules effect: the story the body tells. |
-| 41–75 | Lingering wound | The location's Serious Injury effect. It heals only after three Long Rests, each with a successful Hard Medicine test. |
-| 76+ | Ruin | Permanent: the location's Light Injury effect forever, healed only by exceptional means. Roll d6: on a 6, or if you already have a Ruin there, it is a Loss instead: the eye, hand, arm or leg is gone, and the location's Serious effect is permanent (a lost eye also gives −2 to ranged attacks). |
+| 41–75 | Lingering wound | The location's Serious Injury effect. It heals only after three Long Rests, each with a successful Hard Medicine (First Aid) test. |
+| 76+ | Ruin | Permanent: the location's Light Injury effect forever, healed only by exceptional means. Roll d6: on a 6, or if you already have a Ruin there, it is a Loss instead: the eye, hand, arm, leg or foot is gone, and the location's Serious effect is permanent (a lost eye also gives −2 to ranged attacks). |
 
 Note: Lingering wounds heal, so not every result on this table is permanent; this softens the earlier direction that Grave Wounds heal only by exceptional means or never. Scars and Ruin keep it.
 
-**Stabilizing (Established 2026-10-16):** an ally stabilizes a Dying character with a successful Tend (Medicine, Use a Skill) or by using a bandage (Use an Item, no test). A stable character stays unconscious at 0 HP and wakes at 1 HP after 1d4 hours, or sooner if healed.
+**Stabilizing (Established 2026-10-16):** an ally stabilizes a Dying character with a successful Tend (Medicine: First Aid, Use a Skill) or by using a bandage (Use an Item, no test). A stable character stays unconscious at 0 HP and wakes at 1 HP after 1d4 hours, or sooner if healed.
+
+**Rejoining (Established 2026-12-08):** a stabilized character can rejoin the group's travel and fights after their next qualifying Short Rest. They return with only the HP, Grit and Focus that rest restored, plus every Injury, Grave Wound and Fatigue effect. Until then they wake as above but don't act as a full member of the group. A stabilized character who has not yet rejoined may travel with support if conscious and physically capable of walking. Otherwise, they must be carried (see Expedition travel, Load). Neither form of assistance restores full participation before the next qualifying Short Rest.
 
 **The Ebb: dying (Established 2026-10-16; numbers Draft).** A GM-only system. The GM rolls in secret and keeps the fallen character's severity private; players see only what their characters see, so they never know exactly how long they have, only that they must act.
 
 1. **Falling table.** When a character falls, the GM secretly rolls d100: +5 per point of damage the felling blow dealt past 0 HP, +20 if it was an Overwhelming critical, −3 × the character's Vigor tens digit. 01–40 Grazed, 41–70 Bleeding, 71–90 Grievous, 91+ Mortal.
 2. **Each round,** at the end of the fallen character's turn, the GM secretly rolls d6. Grazed: 1 worsens a step, 6 the bleeding stops by itself (stable). Bleeding: 1–2 worsens, 6 eases to Grazed. Grievous: 1–2 worsens. Mortal: 1–3, the character dies.
-3. **A hit on a fallen character** worsens them one step and leaves a Grave Wound.
-4. **What players see.** GM cues: Grazed, groaning and trying to rise; Bleeding, blood pooling and ragged breath; Grievous, pale and still, eyes unfocused; Mortal, a rattle in the throat, barely breathing. Anyone who attempts a Tend learns the true severity, even on a failed test.
-5. **Cost of survival** (when stabilized): Grazed, wake at 1 HP after 1d4 hours, with no Injury; Bleeding, the same, plus an Injury rolled normally, and that night's rest restores no HP; Grievous, the same, plus an Injury rolled at +30 severity; Mortal, a roll on the Grave Wound table at +20, unconscious until the next Short Rest. (Revised 2026-10-17: Grievous no longer rolls on the Grave Wound table, and Mortal is no longer a certain permanent wound, since a Scar is possible.)
-6. **Grit, "I refuse to die":** once while fallen, the player may spend 1 Grit; the GM ignores the next roll that would worsen them, without saying whether it mattered.
-7. **Fortune, "Providence watches":** the player may spend a point to have the GM secretly reroll the Falling table.
+3. Outside an encounter (Established 2026-12-15): The Ebb always runs in rounds. When a character falls Dying outside an encounter, play moves to rounds until they are stabilized or dead. Companions who are awake (a watch, or anyone the watch wakes) can act; a Dying character no one is watching keeps rolling.
+4. **A hit on a fallen character** worsens them one step and leaves a Grave Wound.
+5. **What players see.** GM cues: Grazed, groaning and trying to rise; Bleeding, blood pooling and ragged breath; Grievous, pale and still, eyes unfocused; Mortal, a rattle in the throat, barely breathing. Anyone who attempts a Tend learns the true severity, even on a failed test.
+6. **Cost of survival** (when stabilized): Grazed, wake at 1 HP after 1d4 hours, with no Injury; Bleeding, the same, plus an Injury rolled normally, and that night's rest restores no HP; Grievous, the same, plus an Injury rolled at +30 severity; Mortal, a roll on the Grave Wound table at +20, unconscious until the next Short Rest. (Revised 2026-10-17: Grievous no longer rolls on the Grave Wound table, and Mortal is no longer a certain permanent wound, since a Scar is possible.)
+7. **Grit, "I refuse to die":** once while fallen, the player may spend 1 Grit; the GM ignores the next roll that would worsen them, without saying whether it mattered.
+8. **Fortune, "Providence watches":** the player may spend a point to have the GM secretly reroll the Falling table.
 
 Tested (Vigor 50): left alone, Grazed dies 40% of the time (recovers alone 60%), Bleeding 80%, Grievous and Mortal always (about 5 and 2 rounds). After a hard hit (4 past 0 HP), the chance the character is already dead when help arrives is 8% after 1 round, 15% after 2, 22% after 3 and 37% after 5; after an Overwhelming critical, 17%, 29%, 39% and 55%. Vigor 75 lowers these and Vigor 30 raises them.
 
