@@ -1,6 +1,6 @@
 {
   "doc_url": "https://claude.ai/artifact/Dc8Nypw42Rc1r671wapdtd",
-  "synced_at": "2026-12-18T21:31:18Z",
+  "synced_at": "2026-12-18T23:09:42Z",
   "tabs": [
     {
       "order": 1,
@@ -66,10 +66,10 @@
       "order": 7,
       "name": "Combat",
       "id": "1fd1d293-8350",
-      "rev": 62,
+      "rev": 63,
       "file": "tabs/07-combat.md",
-      "bytes": 127132,
-      "sha256": "f6a3b524a9c80f7a335d8cd57e6afea48143d8b771166ab524780cdd05bcb9f0",
+      "bytes": 127241,
+      "sha256": "12724c8472cce0585f72f0274827c06681a19ac6440686b5aab6f6779ef6a163",
       "transcribed": false
     },
     {
