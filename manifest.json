@@ -1,6 +1,6 @@
 {
   "doc_url": "https://claude.ai/artifact/Dc8Nypw42Rc1r671wapdtd",
-  "synced_at": "2026-12-16T10:10:09Z",
+  "synced_at": "2026-12-18T21:31:18Z",
   "tabs": [
     {
       "order": 1,
@@ -16,10 +16,10 @@
       "order": 2,
       "name": "Core Rules",
       "id": "ea8f2766-3ed7",
-      "rev": 14,
+      "rev": 22,
       "file": "tabs/02-core-rules.md",
-      "bytes": 73058,
-      "sha256": "cab24094848af1530136153d1f942f28e542e0dbd48cc0fc477fff77269aa7be",
+      "bytes": 79911,
+      "sha256": "9ebf76c428e6e9a5a750f215661d873f9e3410c821e7487751e18ccdd269b876",
       "transcribed": false
     },
     {
@@ -66,10 +66,10 @@
       "order": 7,
       "name": "Combat",
       "id": "1fd1d293-8350",
-      "rev": 58,
+      "rev": 62,
       "file": "tabs/07-combat.md",
-      "bytes": 119793,
-      "sha256": "7e411941f3842237ae285f20f36f3993e516b610be1aba2937659fa0f9bcd0b8",
+      "bytes": 127132,
+      "sha256": "f6a3b524a9c80f7a335d8cd57e6afea48143d8b771166ab524780cdd05bcb9f0",
       "transcribed": false
     },
     {
@@ -96,10 +96,10 @@
       "order": 10,
       "name": "Decision log",
       "id": "30896428-c559",
-      "rev": 20,
+      "rev": 21,
       "file": "tabs/10-decision-log.md",
-      "bytes": 97305,
-      "sha256": "129d7477f2753d9128a2d3d8a1515e8ce4ccda59b465b792a6c2e04abe36f74b",
+      "bytes": 101807,
+      "sha256": "b37888e7d3d966efd43012f2659636e9926c7f8ee6ded551cf73243f57f018b0",
       "transcribed": false
     },
     {
