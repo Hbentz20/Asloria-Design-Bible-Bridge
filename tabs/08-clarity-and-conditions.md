@@ -62,7 +62,7 @@ Only the five elemental conditions have rules text; at least a dozen more are na
 
 | Condition | Type | Effect |
 | --- | --- | --- |
-| Bleeding (1–3) | Special | At the end of each of your turns, lose HP equal to your Bleeding value; this bypasses Guard. Each new source adds +1, up to 3. Ends when bound: a successful Tend, a bandage, or a Brief Rest. Bleeding costs HP only while play is in rounds: outside rounds it stays but costs no HP, and the loss resumes when rounds resume. A character with Bleeding can’t march until it ends (Draft 2026-12-23) |
+| Bleeding (1–3) | Special | At the end of each of your turns, lose HP equal to your Bleeding value; this bypasses Guard. Each new source adds +1, up to 3. Ends when bound: a successful Tend, a bandage, or a Brief Rest. Bleeding costs HP only while play is in rounds: outside rounds it stays but costs no HP, and the loss resumes when rounds resume (Established 2026-12-23). A character with Bleeding can’t march, or be carried on a march, until it ends (Draft 2026-12-23) |
 | Exposed | Minor | The next hit on you before the end of your next turn ignores your Guard and hits HP |
 | Staggered | Minor | −2 Defense until the end of your next turn |
 | Flat-Footed | Minor | No reactions until the end of your next turn (merges Off Balance) |
