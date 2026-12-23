@@ -1,6 +1,6 @@
 {
   "doc_url": "https://claude.ai/artifact/Dc8Nypw42Rc1r671wapdtd",
-  "synced_at": "2026-12-18T23:09:42Z",
+  "synced_at": "2026-12-23T18:33:28Z",
   "tabs": [
     {
       "order": 1,
@@ -16,10 +16,10 @@
       "order": 2,
       "name": "Core Rules",
       "id": "ea8f2766-3ed7",
-      "rev": 22,
+      "rev": 24,
       "file": "tabs/02-core-rules.md",
-      "bytes": 79911,
-      "sha256": "9ebf76c428e6e9a5a750f215661d873f9e3410c821e7487751e18ccdd269b876",
+      "bytes": 80290,
+      "sha256": "75e4513856c0f513a799c7990cf634e76e58b6dc845a3283712813da7bcc5b92",
       "transcribed": false
     },
     {
@@ -66,20 +66,20 @@
       "order": 7,
       "name": "Combat",
       "id": "1fd1d293-8350",
-      "rev": 63,
+      "rev": 67,
       "file": "tabs/07-combat.md",
-      "bytes": 127241,
-      "sha256": "12724c8472cce0585f72f0274827c06681a19ac6440686b5aab6f6779ef6a163",
+      "bytes": 127781,
+      "sha256": "5d7a67f16e418f853916bcd21d809e85c9d998843919895d8becd12efe208313",
       "transcribed": false
     },
     {
       "order": 8,
       "name": "Clarity and Conditions",
       "id": "f324c95b-93c8",
-      "rev": 4,
+      "rev": 5,
       "file": "tabs/08-clarity-and-conditions.md",
-      "bytes": 9420,
-      "sha256": "42eb95a7be7e5f1e2d3a8cadf99bd32c08495f2ffd526c1bdac673b80492b425",
+      "bytes": 9624,
+      "sha256": "55aa2e047c40acb9cfcab3c023e509dbf3702d366cb829a5618f9e244b8dbff5",
       "transcribed": false
     },
     {
@@ -96,10 +96,10 @@
       "order": 10,
       "name": "Decision log",
       "id": "30896428-c559",
-      "rev": 21,
+      "rev": 22,
       "file": "tabs/10-decision-log.md",
-      "bytes": 101807,
-      "sha256": "b37888e7d3d966efd43012f2659636e9926c7f8ee6ded551cf73243f57f018b0",
+      "bytes": 105455,
+      "sha256": "f6aecaf34eb2d9ab8525008adfa6177c3655820b1f8a1bd217007f1ea3e47f6a",
       "transcribed": false
     },
     {
